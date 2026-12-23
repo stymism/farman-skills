@@ -7,7 +7,7 @@ description: ローカルのStable Diffusion XL(SDXL)で画像を生成するス
 
 ローカルPCの SDXL (Stable Diffusion XL base 1.0) で画像を生成する。ONNX Runtime + CPU実行。**完全無料・オフライン・商用利用可**。
 
-- 環境の場所: `C:\claude code\sdxl-local`
+- 環境の場所: `C:\claude code\systems\sdxl-local`
 - 構築日: 2026-07-31
 
 ## 最初に確認すること
@@ -15,7 +15,7 @@ description: ローカルのStable Diffusion XL(SDXL)で画像を生成するス
 このスキルは**Windowsローカル環境専用**。Cowork(クラウド)では動かない。
 
 ```bash
-ls "C:\claude code\sdxl-local\generate.py"
+ls "C:\claude code\systems\sdxl-local\generate.py"
 ```
 
 存在しなければ未構築。その場合はこのスキルの「未構築のPCでのセットアップ」に従うか、
@@ -24,7 +24,7 @@ ls "C:\claude code\sdxl-local\generate.py"
 ## 実行のしかた
 
 ```bash
-cd "C:\claude code\sdxl-local"
+cd "C:\claude code\systems\sdxl-local"
 ./venv/Scripts/python.exe generate.py "英語のプロンプト" --out 出力パス.png
 ```
 
@@ -113,7 +113,7 @@ NVIDIA GPU搭載機に移す場合は CUDA版 PyTorch + diffusers で素直にGP
 別PCで使いたい場合(13GBのダウンロードと約30分を要する。**必ず事前に了承を取る**):
 
 ```bash
-mkdir "C:\claude code\sdxl-local" && cd "C:\claude code\sdxl-local"
+mkdir "C:\claude code\systems\sdxl-local" && cd "C:\claude code\systems\sdxl-local"
 python -m venv venv
 ./venv/Scripts/pip.exe install optimum-onnx onnxruntime torch diffusers transformers onnx
 ```
@@ -122,7 +122,7 @@ python -m venv venv
 `optimum` のパッケージ検出は `onnxruntime-directml` を認識しない不具合があるため、
 CLI (`python -m optimum.exporters.onnx`) ではなくスクリプトから
 `iu._onnxruntime_available = True` を立てて `main_export()` を直接呼ぶ。
-詳細は正本PCの `C:\claude code\sdxl-local\export_onnx.py` を参照。
+詳細は正本PCの `C:\claude code\systems\sdxl-local\export_onnx.py` を参照。
 
 ## ライセンス
 

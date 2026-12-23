@@ -7,7 +7,7 @@
 - **プラグイン**: `personal-suite`
 - **正本**: `C:\claude code\skills-marketplace\plugins\personal-suite\skills\image-gen\`
 - **取り込み**: `claude plugin update personal-suite@farman-skills`
-- **実行環境**: Windowsローカル専用（**Cowork不可**）。`C:\claude code\sdxl-local` に環境が必要
+- **実行環境**: Windowsローカル専用（**Cowork不可**）。`C:\claude code\systems\sdxl-local` に環境が必要
 
 ## 起動するとき
 
@@ -33,4 +33,4 @@
 
 | 日付 | 内容 |
 |---|---|
-| 2026-07-31 | 新規作成。SDXLローカル環境（`C:\claude code\sdxl-local`）の構築に伴い、解像度崩壊の罠と誤診しやすい症状を含めて文書化 |
+| 2026-07-31 | 新規作成。SDXLローカル環境（`C:\claude code\systems\sdxl-local`）の構築に伴い、解像度崩壊の罠と誤診しやすい症状を含めて文書化 |

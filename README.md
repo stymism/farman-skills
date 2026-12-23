@@ -22,7 +22,7 @@ y-ino / Farman の個人スキルを **ローカルClaude CodeとクラウドCow
 |---|---|---|
 | `plaud-html` | ❌ | PowerShell・`C:\`パス・`~/.plaud/plaud-config.json`・OneDrive作業ディレクトリ・ローカルgit認証に依存 |
 | `skill-sync` | ❌ | 正本リポジトリ（`C:\claude code\skills-marketplace`）へのローカルアクセスが必要 |
-| `image-gen` | ❌ | ローカルのSDXL環境（`C:\claude code\sdxl-local`・13GB）とCPU実行に依存 |
+| `image-gen` | ❌ | ローカルのSDXL環境（`C:\claude code\systems\sdxl-local`・13GB）とCPU実行に依存 |
 | その他27スキル | ⭕ | MCP・コネクタ・思考手順が主体。ロゴ/アイコン生成のみ `GEMINI_API_KEY` が必要 |
 
 ## 使い方
