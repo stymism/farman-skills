@@ -73,7 +73,7 @@ let PARTNERS = [
   ['ヤンマー', 'yanmar'], ['ジョンディア', 'john-deere'], ['カウシェ', 'kauche'], ['大和ハウス', 'daiwa-house'], ['関東農政局', 'kanto-noseikyoku'],
   ['山梨県立大学', 'yamanashi-kenritsu-daigaku'], ['農業実践大学校', 'nogyo-jissen-daigakko'], ['ノラーズ', 'noras'], ['アグリマインド', 'agrimind'], ['日建リース', 'nikken-lease'],
   ['住友商事', 'sumitomo-shoji'], ['田中青果', 'tanaka-seika'], ['TOWING', 'towing'], ['農林水産省', 'maff'], ['ベーテル', 'bethel'],
-  ['北杜市', 'hokuto-shi'],
+  ['北杜市', 'hokuto-shi'], ['キキトリ', 'kikitori', ['nimaru', 'kikitori', '二丸']],
 ].map(([name, slug, titleOnly]) => ({ name, slug, titleOnly: titleOnly || [] }));
 
 /* ---- plaud_規則.json を読む（形はいくつか受け付ける） ---- */
